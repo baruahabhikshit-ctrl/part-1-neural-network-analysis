@@ -1,0 +1,4 @@
+Configuration,Learning Rate,Epochs,Final Train Accuracy,Final Test Accuracy
+Experiment 1: Standard Config,0.001,20,1.0,0.84
+Experiment 2: High Learning Rate (Fast/Erratic),0.1,20,0.985,0.9825
+Experiment 3: Extended Training Cycles,0.001,50,1.0,0.72
